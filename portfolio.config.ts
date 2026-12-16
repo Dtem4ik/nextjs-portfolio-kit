@@ -15,8 +15,8 @@ const role = {
 } as const;
 
 const bio = {
-  en: "Frontend engineer who builds products, not just screens. 7+ years of production experience with React, Next.js, TypeScript, Vue 3 and Nuxt 3, now growing into full-stack with Node.js and FastAPI. I built from scratch the inventory and sales platform a real estate developer runs on every day, shipped three LLM features to production (call QA agents, AI search, a live sales assistant) and was the sole frontend engineer at Satya, an Israeli B2B SaaS in Herzliya. I care about accessibility, i18n, SEO and design systems. Israeli citizen based in the Haifa area, open to Frontend and Full-Stack roles in Haifa or hybrid in Tel Aviv / Herzliya.",
-  ru: "Frontend-разработчик, который делает продукты, а не просто экраны. 7+ лет продакшен-опыта с React, Next.js, TypeScript, Vue 3 и Nuxt 3, расту в full-stack на Node.js и FastAPI. С нуля построил платформу квартир и продаж, на которой каждый день работает застройщик, выкатил в продакшен три LLM-фичи (агенты контроля качества звонков, AI-поиск, ассистент для продаж) и был единственным фронтенд-разработчиком в Satya, израильском B2B SaaS в Герцлии. Мне важны доступность, i18n, SEO и дизайн-системы. Гражданин Израиля, живу в районе Хайфы, открыт к Frontend и Full-Stack ролям в Хайфе или гибриду в Тель-Авиве / Герцлии.",
+  en: "Frontend engineer who builds products, not just screens. 7+ years of production experience with React, Next.js, TypeScript, Vue 3 and Nuxt 3, now growing into full-stack with Node.js and FastAPI. I built from scratch the inventory and sales platform a real estate developer runs on every day, built the UI for three AI features the sales team uses every day (call QA, AI search, a live sales assistant) and was the sole frontend engineer at Satya, an Israeli B2B SaaS in Herzliya. I care about accessibility, i18n, SEO and design systems. Israeli citizen based in the Haifa area, open to Frontend and Full-Stack roles in Haifa or hybrid in Tel Aviv / Herzliya.",
+  ru: "Frontend-разработчик, который делает продукты, а не просто экраны. 7+ лет продакшен-опыта с React, Next.js, TypeScript, Vue 3 и Nuxt 3, расту в full-stack на Node.js и FastAPI. С нуля построил платформу квартир и продаж, на которой каждый день работает застройщик, сделал интерфейс для трёх AI-фич, которыми каждый день пользуется отдел продаж (контроль качества звонков, AI-поиск, ассистент для продаж) и был единственным фронтенд-разработчиком в Satya, израильском B2B SaaS в Герцлии. Мне важны доступность, i18n, SEO и дизайн-системы. Гражданин Израиля, живу в районе Хайфы, открыт к Frontend и Full-Stack ролям в Хайфе или гибриду в Тель-Авиве / Герцлии.",
 } as const;
 
 /**
@@ -25,8 +25,8 @@ const bio = {
  * full `bio` still powers the hero and the JSON-LD Person description.
  */
 const tagline = {
-  en: "Frontend & Full-Stack Engineer: 7+ years with React, Next.js and TypeScript. Built a sales platform used daily and shipped LLM features to production. Haifa, Israel.",
-  ru: "Frontend & Full-Stack разработчик: 7+ лет на React, Next.js и TypeScript. Построил платформу продаж и выкатил LLM-фичи в продакшен. Хайфа, Израиль.",
+  en: "Frontend & Full-Stack Engineer: 7+ years with React, Next.js and TypeScript. Built a sales platform used daily and the UI for AI features in it. Haifa, Israel.",
+  ru: "Frontend & Full-Stack разработчик: 7+ лет на React, Next.js и TypeScript. Построил платформу продаж и интерфейс AI-фич в ней. Хайфа, Израиль.",
 } as const;
 
 const avatar = "/avatar.jpeg";
